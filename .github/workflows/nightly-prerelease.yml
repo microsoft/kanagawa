@@ -131,7 +131,7 @@ jobs:
           cd out
           for f in *; do [ -f "$f" ] || continue; shasum -a 256 "$f" > "$f.sha256"; done
       - name: Create/Update prerelease
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: ${{ needs.prepare.outputs.tag }}
           name: Nightly ${{ needs.prepare.outputs.date }}
